@@ -3,7 +3,7 @@
  "package": "aiointercept",
  "version": "1.0.0",
  "title": "مكتبة aiointercept للغة APL",
- "description": "مكتبة aiointercept للغة APL. كلمات عربية للغة APL تلف حزمة aiointercept.",
+ "description": "محاكاة طلبات aiohttp في الاختبارات بأسماء عربية: اعتراض الطلبات وردودها عبر خادم اختبار حقيقي.",
  "entry": "aiointercept_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
