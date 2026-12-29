@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة aiointercept للغة APL
 
 مكتبة aiointercept للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aiointercept`.
